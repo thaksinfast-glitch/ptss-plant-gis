@@ -1,0 +1,32 @@
+{
+  "name": "PTSS Plant GIS โรงเรียนพุทไธสง",
+  "short_name": "PTSS Plant GIS",
+  "description": "ระบบสำรวจพิกัดพรรณไม้ GIS โรงเรียนพุทไธสง อ.พุทไธสง จ.บุรีรัมย์ โดย Mr.Thaksin",
+  "lang": "th",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

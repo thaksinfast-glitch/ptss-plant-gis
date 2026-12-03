@@ -1,0 +1,9 @@
+{
+  "name": "ptss-plant-gis",
+  "version": "1.0.0",
+  "description": "PTSS Plant GIS by Mr.Thaksin — Progressive Web App (PWA) สำหรับสำรวจพิกัดพรรณไม้โรงเรียนพุทไธสง",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

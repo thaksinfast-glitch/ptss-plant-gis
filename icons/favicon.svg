@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#064e3b" />
+  <circle cx="256" cy="240" r="176" fill="#059669" opacity="0.28" />
+  <circle cx="256" cy="240" r="154" fill="none" stroke="#10b981" stroke-width="10" opacity="0.7" />
+  <!-- Map pin silhouette -->
+  <path d="M256 84c-82 0-148 64-148 144 0 96 148 214 148 214s148-118 148-214c0-80-66-144-148-144z" fill="#ffffff" />
+  <!-- Emerald botanical tree/leaf inside pin -->
+  <path d="M256 132c-34 0-60 25-64 58-24 8-40 30-40 55 0 32 26 58 58 58h24v48h44v-48h24c32 0 58-26 58-58 0-25-16-47-40-55-4-33-30-58-64-58z" fill="#059669" />
+  <path d="M256 154v144M256 226l-28-24M256 252l30-26" stroke="#ecfdf5" stroke-width="12" stroke-linecap="round" fill="none" />
+</svg>
